@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Portfolio<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="contatti.html">Contatti</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1 class="fade-in">Ciao, sono <span class="accent-gradient">Marco Rossi</span></h1>
+            <p class="subtitle fade-in delay-1">Web Developer & UI/UX Designer</p>
+            <p class="description fade-in delay-2">Creo esperienze digitali moderne e minimaliste che combinano design elegante e funzionalità avanzate.</p>
+            <div class="cta-buttons fade-in delay-3">
+                <a href="contatti.html" class="btn btn-primary">Contattami</a>
+                <a href="#services" class="btn btn-secondary">Scopri di più</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title fade-in">I Miei Servizi</h2>
+            <div class="services-grid">
+                <div class="card fade-in delay-1">
+                    <div class="card-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Sviluppo siti web moderni e performanti utilizzando le tecnologie più recenti del mercato.</p>
+                </div>
+                <div class="card fade-in delay-2">
+                    <div class="card-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Progetto interfacce intuitive e accattivanti con un'attenzione particolare all'esperienza utente.</p>
+                </div>
+                <div class="card fade-in delay-3">
+                    <div class="card-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Creo layout completamente responsive che si adattano perfettamente a ogni dispositivo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container about-content">
+            <div class="about-text fade-in">
+                <h2 class="section-title">Chi Sono</h2>
+                <p>Sono uno sviluppatore web passionato con oltre 5 anni di esperienza nella creazione di soluzioni digitali innovative. Mi specializzo in sviluppo front-end e design di interfacce moderne.</p>
+                <p>Il mio approccio combina creatività e tecnica per realizzare progetti unici che superano le aspettative dei clienti.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 Portfolio. Tutti i diritti riservati.</p>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
